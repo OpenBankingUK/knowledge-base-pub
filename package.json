@@ -13,7 +13,7 @@
     "node": ">=8.6"
   },
   "devDependencies": {
-    "@textlint-rule/textlint-rule-no-unmatched-pair": "^1.0.7",
+    "@textlint-rule/textlint-rule-no-unmatched-pair": "^1.0.8",
     "@types/markdown-it": "^0.0.8",
     "@vuepress/plugin-back-to-top": "^1.0.0-rc.1",
     "@vuepress/plugin-nprogress": "^1.0.0-rc.1",
